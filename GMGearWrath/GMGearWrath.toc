@@ -1,0 +1,10 @@
+## Interface: 30300
+## Title: |cffffd100GM Gear Wrath|r
+## Notes: GM Gear Wrath V9 - UI nativa compacta para Interface > AddOns, com validacao, anti-duplicacao por GUID e historico permanente.
+## Author: GMderken
+## Version: 9.0.0
+## DefaultState: Enabled
+## SavedVariables: GMGearWrathDB
+Data.lua
+Core.lua
+NativeUI.xml

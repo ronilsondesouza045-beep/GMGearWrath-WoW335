@@ -1,0 +1,16 @@
+# WoW local/user data
+WTF/
+Cache/
+Logs/
+Screenshots/
+SavedVariables/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Temporary packages
+*.tmp
+*.bak

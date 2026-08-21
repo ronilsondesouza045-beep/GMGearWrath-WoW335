@@ -1,0 +1,4 @@
+<Ui xmlns="http://www.blizzard.com/wow/ui/">
+    <!-- V9: UI nativa dimensionada para InterfaceOptionsFramePanelContainer do WoW 3.3.5a. -->
+    <Script file="NativeUI.lua"/>
+</Ui>
