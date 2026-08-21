@@ -1,0 +1,17 @@
+CORRECAO DO PUBLICADOR - GM GEAR WRATH
+
+O erro anterior acontecia porque "gh repo view" retorna erro quando o repositorio
+ainda nao existe. Isso e normal, mas o PowerShell 5.1 estava encerrando o script.
+
+COMO USAR:
+
+1. Extraia estes dois arquivos.
+2. Copie PUBLICAR_NO_GITHUB_CORRIGIDO.ps1 e PUBLICAR_NO_GITHUB_CORRIGIDO.bat
+   para dentro da pasta:
+   GMGearWrath_GitHub_Ready
+3. Execute PUBLICAR_NO_GITHUB_CORRIGIDO.bat
+4. O script vai aproveitar o .git e o commit que voce ja criou.
+5. Quando detectar que o repositorio nao existe, ele vai cria-lo normalmente.
+6. Depois cria a Release v9.0 e envia o ZIP.
+
+Os avisos "LF will be replaced by CRLF" sao normais no Windows e nao sao erro.
